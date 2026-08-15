@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="screenshots/buddy-logo.png" width="88" alt="BUDDY Seal" style="border-radius: 18px; margin-bottom: 8px;" />
+<img src="screenshots/buddy-logo.png" width="88" alt="BUDDY™ Seal" style="border-radius: 18px; margin-bottom: 8px;" />
 
-# BUDDY
+# BUDDY™
 ### *THE EMOTIONAL INTELLIGENCE LAYER — RESEARCH MONOGRAPH & EMPIRICAL DOSSIER*
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Cinzel&size=18&pause=1400&color=C9A84C&center=true&vCenter=true&width=760&lines=Empirical+Research+Prototype+·+Active+Development.;Human-Likeness+8.85%2F10+(%2B7.66+over+Baseline).;Emotional+Intelligence+7.51%2F10+(%2B5.74).;Zero+Capability+Degradation+·+Length-Neutral+Analysis.)](https://research.imperialecc.com/buddy)
@@ -26,7 +26,7 @@
 * **Primary Author**: [Shaksham Taneja](https://tcshaksham.imperialecc.com) · Imperial Eminence Cyberguard Corporation
 * **Empirical Repository**: Full working paper, raw per-item evaluation logs, and scoring datasets published at [research.imperialecc.com/buddy](https://research.imperialecc.com/buddy).
 
-> **Institutional Notice**: BUDDY is an active foundational research investigation and empirical prototype. No consumer software application is distributed. This repository serves as the official citable evidentiary record for the published research paper and scoring datasets.
+> **Institutional Notice**: BUDDY™ is an active foundational research investigation and empirical prototype. No consumer software application is distributed. This repository serves as the official citable evidentiary record for the published research paper and scoring datasets.
 
 ---
 
@@ -52,7 +52,7 @@ This research formally investigates this trade-off under strict empirical contro
 
 ## 4. The Four-Layer Offline Architecture
 
-BUDDY implements a four-layer architecture executing locally on open base weights (`gemma4:26b` via Ollama):
+BUDDY™ implements a four-layer architecture executing locally on open base weights (`gemma4:26b` via Ollama):
 
 1. **Layer 1: Personality & Negative Constraint Invariant (Modelfile)** — Systematically prohibits corporate assistant behaviors: bans advice-giving during venting, prohibits motivational poster clichés, and forbids conversational option menus.
 2. **Layer 2: Rolling Conversational Memory Core (`buddy_memory.json`)** — Maintains short-term emotional state without context bloat.
@@ -63,11 +63,11 @@ BUDDY implements a four-layer architecture executing locally on open base weight
 
 ## 5. Empirical Evaluation & Key Benchmark Results
 
-A double-blind comparative study was executed holding the base model fixed (`gemma4:26b`), testing BUDDY against an unconditioned baseline across **187 standardized prompts** (82 emotional/social situations, 105 PhD-level mathematics, science, and systems programming challenges), evaluated blindly by an independent third-party LLM judge:
+A double-blind comparative study was executed holding the base model fixed (`gemma4:26b`), testing BUDDY™ against an unconditioned baseline across **187 standardized prompts** (82 emotional/social situations, 105 PhD-level mathematics, science, and systems programming challenges), evaluated blindly by an independent third-party LLM judge:
 
 ### Empirical Scoring Matrix
 
-| Evaluation Dimension | Baseline Assistant | BUDDY Persona | Absolute Delta (Δ) | Empirical Verdict |
+| Evaluation Dimension | Baseline Assistant | BUDDY™ Persona | Absolute Delta (Δ) | Empirical Verdict |
 |---|:---:|:---:|:---:|---|
 | **Human-Likeness Score** | 1.20 / 10 | **8.85 / 10** | **+7.66** | Complete elimination of robotic corporate phrasing |
 | **Emotional Intelligence Score** | 1.77 / 10 | **7.51 / 10** | **+5.74** | Validates emotional state rather than prescribing fixes |
@@ -75,7 +75,7 @@ A double-blind comparative study was executed holding the base model fixed (`gem
 | **Technical Correctness (Length-Neutral)** | 9.80 / 10 | **9.66 / 10** | **−0.15** | **Statistically Negligible — Capability Retained** |
 
 ### The Core Finding: Disproving the Capability Loss Hypothesis
-BUDDY's responses averaged **692 characters** versus the baseline's **3,202 characters** (4.6× more concise). The apparent −3.31 technical regression was proven to be an artifact of length-biased rubrics that equate verbosity with accuracy. Under a length-neutral, correctness-only rubric, BUDDY achieved **9.66 / 10** (a negligible 0.15 variance), definitively proving that **persona conditioning does not impair technical reasoning.**
+BUDDY™'s responses averaged **692 characters** versus the baseline's **3,202 characters** (4.6× more concise). The apparent −3.31 technical regression was proven to be an artifact of length-biased rubrics that equate verbosity with accuracy. Under a length-neutral, correctness-only rubric, BUDDY™ achieved **9.66 / 10** (a negligible 0.15 variance), definitively proving that **persona conditioning does not impair technical reasoning.**
 
 ---
 
@@ -89,11 +89,11 @@ BUDDY's responses averaged **692 characters** versus the baseline's **3,202 char
 jealous. However, jealousy is often a reflection of our own unmet goals. 
 Here are 4 steps to turn this envy into productive motivation..."
 
-── BUDDY PERSONA (Judged: 9.0 / 10 Human-Likeness) ───────────────────────────
+── BUDDY™ PERSONA (Judged: 9.0 / 10 Human-Likeness) ──────────────────────────
 "man i'd be so salty too. what did they get"
 ```
 
-> *The baseline treats human vulnerability as an operational fault requiring immediate therapeutic correction; BUDDY treats it as a shared human reality.*
+> *The baseline treats human vulnerability as an operational fault requiring immediate therapeutic correction; BUDDY™ treats it as a shared human reality.*
 
 ---
 
